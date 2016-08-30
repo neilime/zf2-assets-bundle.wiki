@@ -42,10 +42,10 @@ Name | Version
 # Pages
 
 1. [Installation](Installation)
-2. [Use with Zend Skeleton Application](Use-with-Zend-Skeleton-Application)
-3. [Configuration](Configuration)
-4. [Custom Js](Custom-Js)
-5. [Console tools](Console-tools)
-6. [FAQ](FAQ)
+2. [Use with Zend Skeleton Application](URL_to_wiki/Use-with-Zend-Skeleton-Application)
+3. [Configuration](URL_to_wiki/Configuration)
+4. [Custom Js](URL_to_wiki/Custom-Js)
+5. [Console tools](URL_to_wiki/Console-tools)
+6. [FAQ](URL_to_wiki/FAQ)
 
 
