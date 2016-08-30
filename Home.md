@@ -26,7 +26,7 @@ In production :
 * [lessphp](https://github.com/neilime/lessphp) (latest master).
 * [Minify](https://github.com/mrclay/minify) (latest master).
 
-# Menu 
+# Pages
 
 1. [Installation](Installation)
 2. [Use with Zend Skeleton Application](Use-with-Zend-Skeleton-Application)
