@@ -41,11 +41,11 @@ Name | Version
 
 # Pages
 
-1. [Installation](Installation)
-2. [Use with Zend Skeleton Application](URL_to_wiki/Use-with-Zend-Skeleton-Application)
-3. [Configuration](URL_to_wiki/Configuration)
-4. [Custom Js](URL_to_wiki/Custom-Js)
-5. [Console tools](URL_to_wiki/Console-tools)
-6. [FAQ](URL_to_wiki/FAQ)
+1. [Installation](https://github.com/neilime/zf2-assets-bundle/wiki/Installation)
+2. [Use with Zend Skeleton Application](https://github.com/neilime/zf2-assets-bundle/wiki/Use-with-Zend-Skeleton-Application)
+3. [Configuration](https://github.com/neilime/zf2-assets-bundle/wiki/Configuration)
+4. [Custom Js](https://github.com/neilime/zf2-assets-bundle/wiki/Custom-Js)
+5. [Console tools](https://github.com/neilime/zf2-assets-bundle/wiki/Console-tools)
+6. [FAQ](https://github.com/neilime/zf2-assets-bundle/wiki/FAQ)
 
 
