@@ -4,10 +4,10 @@
 
 In the assets_bundle configuration, you can disabled filters for image : 
 ```php
- 'filters' => array(
-        'png' => null,
-        'jpg' => null, 'jpeg' => null,
-        'gif' => null,
+    'filters' => array(
+        'png' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
+        'jpg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(), 'jpeg' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
+        'gif' => new \Zend\Stdlib\ArrayUtils\MergeRemoveKey(),
     ),
 ```
 ## How to change Javascript compressor
