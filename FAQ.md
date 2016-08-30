@@ -1,6 +1,6 @@
-## Filters
+# Filters
 
-### How to disable media optimization
+## How to disable media optimization
 
 In the assets_bundle configuration, you can disabled filters for image : 
 ```php
@@ -10,7 +10,7 @@ In the assets_bundle configuration, you can disabled filters for image :
         'gif' => null,
     ),
 ```
-### How to change Javascript compressor
+## How to change Javascript compressor
 
 In the assets_bundle configuration, you can define which js filter you want to use in configuration
 ```php
@@ -20,9 +20,9 @@ In the assets_bundle configuration, you can define which js filter you want to u
     ),
 ```
 
-## Common errors
+# Common errors
 
-### "/my/file/path.jpeg" has not been cached as file
+## "/my/file/path.jpeg" has not been cached as file
 
 Every media that are called into you stylesheets must be cached, you should define them the assets_bundle configuration :
 ```php
