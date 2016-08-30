@@ -28,6 +28,6 @@ In production :
 
 # Menu 
 
-Installation
+[Installation](/Installation)
 
 
