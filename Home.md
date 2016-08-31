@@ -8,7 +8,7 @@ NOTE : If you want to contribute don't hesitate, I'll review any PR.
 
 # Introduction
 
-_AssetsBundle_ is a module for ZF2 allowing asset management (bundling & caching) like Css, Js and Less, dependent on modules, controllers and actions .
+_AssetsBundle_ is a module for Zend Framework allowing asset management (bundling & caching) like Css, Js and Less, dependent on modules, controllers and actions .
 This module manages the concept of the "development/production" environment.
 
 In development :
