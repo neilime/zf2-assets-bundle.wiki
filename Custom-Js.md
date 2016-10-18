@@ -30,7 +30,7 @@ Edit layout file:
 ```php
 <head>
 <?php 
-// Into head part
+// Into head part, before "echo $this->headScript();"
 
 // Production case
 if(!empty($this->jsCustomUrl)) {
