@@ -28,8 +28,9 @@ public function jscustomAction($sAction = null){
 Edit layout file:
 
 ```php
+<head>
 <?php 
-// Before "echo $this->inlineScript();"
+// Into head part
 
 // Production case
 if(!empty($this->jsCustomUrl)) {
@@ -41,4 +42,5 @@ elseif(is_array($this->jsCustomFiles)){
 	$this->plugin('InlineScript')->appendFile($sJsCustomFile);
     }
 }
+</head>
 ```
