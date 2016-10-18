@@ -31,9 +31,13 @@ Edit layout file:
 // Into head
 
 // Production case
-if(!empty($this->jsCustomUrl))$this->plugin('InlineScript')->appendFile($this->jsCustomUrl.'?'.time()); //Set time() force browser not to cache file, it's not mandatory
+if(!empty($this->jsCustomUrl)) {
+    $this->plugin('InlineScript')->appendFile($this->jsCustomUrl.'?'.time()); // Set time() force browser not to cache file, it's not mandatory
+}
 // Development case
-elseif(is_array($this->jsCustomFiles))foreach($this->jsCustomFiles as $sJsCustomFile){
+elseif(is_array($this->jsCustomFiles)){
+    foreach($this->jsCustomFiles as $sJsCustomFile){
 	$this->plugin('InlineScript')->appendFile($sJsCustomFile);
+    }
 }
 ```
