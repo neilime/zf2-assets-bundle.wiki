@@ -27,7 +27,7 @@ public function jscustomAction($sAction = null){
 
 Edit layout file:
 
-```html
+```php
 <head>
 <?php 
 // Into head part
@@ -42,5 +42,6 @@ elseif(is_array($this->jsCustomFiles)){
 	$this->plugin('InlineScript')->appendFile($sJsCustomFile);
     }
 }
+?>
 </head>
 ```
