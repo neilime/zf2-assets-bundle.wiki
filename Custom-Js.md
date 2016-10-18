@@ -27,7 +27,7 @@ public function jscustomAction($sAction = null){
 
 Edit layout file:
 
-```php
+```html
 <head>
 <?php 
 // Into head part
