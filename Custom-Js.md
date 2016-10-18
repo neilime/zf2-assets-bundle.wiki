@@ -28,8 +28,6 @@ public function jscustomAction($sAction = null){
 Edit layout file:
 
 ```php
-<head>
-<?php 
 // Into head part, before "echo $this->headScript();"
 
 // Production case
@@ -42,6 +40,4 @@ elseif(is_array($this->jsCustomFiles)){
 	$this->plugin('InlineScript')->appendFile($sJsCustomFile);
     }
 }
-?>
-</head>
 ```
