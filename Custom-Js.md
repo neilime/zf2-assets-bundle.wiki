@@ -28,7 +28,8 @@ public function jscustomAction($sAction = null){
 Edit layout file:
 
 ```php
-// Into head
+<?php 
+// Before "echo $this->inlineScript();"
 
 // Production case
 if(!empty($this->jsCustomUrl)) {
