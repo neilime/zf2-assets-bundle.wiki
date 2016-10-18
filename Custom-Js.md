@@ -32,7 +32,7 @@ Edit layout file:
 
 // Production case
 if(!empty($this->jsCustomUrl)) {
-    $this->plugin('InlineScript')->appendFile($this->jsCustomUrl.'?'.time()); // Set time() force browser not to cache file, it's not mandatory
+    $this->plugin('HeadScript')->appendFile($this->jsCustomUrl.'?'.time()); // Set time() force browser not to cache file, it's not mandatory
 }
 // Development case
 elseif(is_array($this->jsCustomFiles)){
