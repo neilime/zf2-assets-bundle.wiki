@@ -11,6 +11,8 @@ The default configuration is setup to run with "Application ZF2 Skeleton"
  * string `cacheUrl` : cache directory base url, you can use the constant `@zfBaseUrl` corresponding to application base url . Default `@zfBaseUrl/assets/cache/`.
  * array `mediaExt` : Put here all medias extensions to be cached. Default `array('jpg','png','gif','cur','ttf','eot','svg','woff')`.
  * boolean `recursiveSearch`: If you define a folder as required asset, it will search for matching assets in that folder and its subfolders. Default `false`.
+ * integer `filesPermissions` : Permissions for created files. Default `0664`
+ * integer `directoriesPermissions` : Permissions for created directories `0775`
 
 ### 2. Assets
 
